@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T06:22:41Z",
+  "updated": "2026-12-02T12:18:58Z",
   "catalogs": {
-    "active": 15805,
+    "active": 15804,
     "beidou": 37,
     "cubesat": 85,
     "galileo": 32,
-    "geo": 553,
+    "geo": 552,
     "glo-ops": 25,
     "goes": 6,
     "gps-ops": 32,
