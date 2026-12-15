@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T00:29:49Z",
+  "updated": "2026-12-15T06:20:40Z",
   "catalogs": {
-    "active": 15767,
+    "active": 15764,
     "beidou": 37,
     "cubesat": 85,
     "galileo": 32,
@@ -18,7 +18,7 @@
     "sarsat": 83,
     "science": 44,
     "spire": 72,
-    "starlink": 10547,
+    "starlink": 10544,
     "stations": 11,
     "weather": 74
   }
